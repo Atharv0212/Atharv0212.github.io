@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T01:58:50.308Z",
+  "fetchedAt": "2026-12-02T02:21:15.270Z",
   "github": {
     "login": "Atharv0212",
     "allTimeContributions": 246,
@@ -1963,17 +1963,17 @@
       {
         "name": "Easy",
         "solved": 31,
-        "total": 979
+        "total": 978
       },
       {
         "name": "Medium",
         "solved": 24,
-        "total": 2154
+        "total": 2155
       },
       {
         "name": "Hard",
         "solved": 1,
-        "total": 995
+        "total": 996
       }
     ],
     "topTags": [
