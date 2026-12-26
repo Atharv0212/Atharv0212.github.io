@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T22:51:05.458Z",
+  "fetchedAt": "2026-12-26T12:58:23.630Z",
   "github": {
     "login": "Atharv0212",
     "allTimeContributions": 246,
@@ -1958,7 +1958,7 @@
   },
   "leetcode": {
     "username": "Atharv2006",
-    "solved": 61,
+    "solved": 63,
     "difficulty": [
       {
         "name": "Easy",
@@ -1967,7 +1967,7 @@
       },
       {
         "name": "Medium",
-        "solved": 27,
+        "solved": 29,
         "total": 2166
       },
       {
