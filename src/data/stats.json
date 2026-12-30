@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T06:19:23.098Z",
+  "fetchedAt": "2026-12-30T23:31:08.977Z",
   "github": {
     "login": "Atharv0212",
     "allTimeContributions": 246,
@@ -1958,7 +1958,7 @@
   },
   "leetcode": {
     "username": "Atharv2006",
-    "solved": 67,
+    "solved": 69,
     "difficulty": [
       {
         "name": "Easy",
@@ -1967,7 +1967,7 @@
       },
       {
         "name": "Medium",
-        "solved": 31,
+        "solved": 33,
         "total": 2168
       },
       {
@@ -1978,9 +1978,9 @@
     ],
     "topTags": [
       "Array",
+      "Binary Search",
       "String",
-      "Stack",
-      "Two Pointers"
+      "Stack"
     ],
     "contest": null
   },
